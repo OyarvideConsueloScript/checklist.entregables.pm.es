@@ -1,6 +1,6 @@
-# checklists-producto-es
+# checklist.entregables.pm.es
 
-Checklists en español para revisar los entregables de producto antes de compartirlos: **PRD, historias de usuario, criterios de aceptación y one-pager de iniciativa**. Pensadas para equipos de manufactura y procesos productivos en Latinoamérica, pero sirven en cualquier contexto.
+Checklists para revisar los entregables de producto antes de compartirlos: **PRD, historias de usuario, criterios de aceptación y one-pager de iniciativa**. Pensadas para equipos de manufactura y procesos productivos.
 
 Por [Consuelo Oyarvide Durán](https://linkedin.com/in/oyarvideconsuelo) · Product Management · Agile · Data · UX · Manufacturing & Tech.
 
@@ -17,8 +17,8 @@ Por [Consuelo Oyarvide Durán](https://linkedin.com/in/oyarvideconsuelo) · Prod
 3. Corregí antes de compartir.
 
 ## Relacionados
-- [prd-manufactura-es](https://github.com/OyarvideConsueloScript/prd-manufactura-es): plantilla de PRD con ejemplo completo.
-- [descubrimiento-ux-planta-es](https://github.com/OyarvideConsueloScript/descubrimiento-ux-planta-es): entrevistas, mapas de procesos y de stakeholders.
+- [prd.manufactura.es](https://github.com/OyarvideConsueloScript/prd.manufactura.es): plantilla de PRD con ejemplo completo.
+- [ux.discovery.manufactura.es](https://github.com/OyarvideConsueloScript/ux.discovery.manufactura.es): entrevistas, mapas de procesos y de stakeholders.
 
 ## Contribuir
 Correcciones, traducciones y ejemplos son bienvenidos: abrí un *issue* o un *pull request*.
